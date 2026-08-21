@@ -17,4 +17,4 @@ My process was the following:
 7. Fix any mistakes I find, using Gemini and Copilot to help me where possible and doing it manually where the models fail me.
 8. Then move on to the next assignment and repeat.
 
-I take full responsibility for the code in the Google Colab note books. This statement was not written by AI.
+I take full responsibility for the code in the Google Colab notebooks. This statement was not written by AI.
