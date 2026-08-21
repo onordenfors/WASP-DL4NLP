@@ -1,6 +1,16 @@
 # WASP-DL4NLP
 Colab Notebooks for WASP-DL4NLP Course
 
+## Assignments
+The assignment solutions can be found in the notebooks from Google Colab named
+
+assignment1.pynb
+assignment2.pynb
+assignment3.pynb
+assignment4.pynb
+
+for assignments 1, 2, 3, and 4 respectively.
+
 ## Statement on feedback.
 I did not hand in my labs for feedback.
 
